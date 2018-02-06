@@ -1,0 +1,7 @@
+Welcome to the RL_MATLAB wiki!
+- The first script to learn LQR controller using Sarsa based RL.
+- Using MonteCarlo learning (Instead of RLS) - Simulate an episode with current U, learn the H matrix
+- Major references - 
+1] Reinforcement Learning Applied to Linear Quadratic Regulation : Steven J. Bradtke
+2] Adaptive linear quadratic control using policy iteration : Steven J. Bradtke, B. Erik Ydstie, Andrew . : C Barto
+
